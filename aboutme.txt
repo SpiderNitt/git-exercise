@@ -1,0 +1,6 @@
+My name is Ajay
+I am learning Git
+I like coding
+I am from AP
+This is my file
+
